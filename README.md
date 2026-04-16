@@ -91,7 +91,7 @@ The benchmark consists of three main components:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/MetaHal-Bench.git
+git clone https://github.com/nishantgawderya1/MetaHal-Bench.git
 cd MetaHal-Bench
 
 # Install dependencies
